@@ -1,0 +1,66 @@
+/* Stiluri generale */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+/* Stiluri pentru titluri  */
+h1 {
+    color: #2c3e50;
+    text-align: center;
+}
+
+h2 {
+    color: #e67e22; 
+    border-bottom: 2px solid #e67e22;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Stiluri pentru Tabea*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0; 
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th{
+    background-color: #2980b9;
+    color: white;
+}
+
+/* Stiluri pentru Imagini*/
+img {
+    max-width: 25%;
+    height: auto;
+    border-radius: 15px; 
+    opacity: 0.9;     
+    transition: opacity 0.3s;
+}
+
+img:hover {
+    opacity: 1.0; 
+}
+
+/* Container pentru a centra imaginile */
+.img-container, .monitor-container {
+    text-align: center;
+    margin-top: 15px;
+}

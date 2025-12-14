@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resurse Calcul Personale</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="info-personale">
+        <h1>Profil Student</h1>
+        <p><strong>Nume si Prenume:</strong> Benta Bogdan-Alexandru</p>
+        <p><strong>Email:</strong> Benta.Za.Bogdan@student.utcluj.ro</p>
+    </header>
+	
+    <hr>
+	
+    <section id="hardware">
+        <h2>Componente și Caracteristici</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Denumire Componenta</th>
+                    <th>Producator</th>
+                    <th>Parametri</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Procesor (CPU)</td>
+                    <td>AMD Ryzen</td>
+                    <td>5 5600H, 3.3 GHz</td>
+                </tr>
+                <tr>
+                    <td>Memorie RAM</td>
+                    <td>Lenovo</td>
+                    <td>16 GB DDR4</td>
+                </tr>
+                <tr>
+                    <td>Placă Video</td>
+                    <td>NVIDIA</td>
+                    <td>RTX 3060</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="retea">
+    <h2>Structura Rețelei Personale</h2>
+       <table>
+            <thead>
+                <tr>
+                    <td>
+			<h3>Caracteristici Conexiune:</h3>
+       			 <ul>
+            			<li>Tip conexiune: Fibră Optică</li>
+          		        <li>Viteza Download: 900 Mbps</li>
+            			<li>Viteza Upload: 500 Mbps</li>
+            			<li>Adresa IP Locală: 192.168.1.x</li>
+        		</ul>
+		    </th>
+                    <th>
+			<div class="img-container">
+            		<img src="images/DiagramaCasaRetea.drawio.png" alt="Diagrama Rețea" class="poza-retea">
+       			 </div>
+		    </th>
+                </tr>
+            </thead>
+        </table>
+    </section>
+	<section id="monitorizare" ondblclick="startSlideshow()"> 
+        <h2>Monitorizare Resurse (Streaming)</h2>
+        <p><small>Dublu-click aici pentru a porni slideshow-ul.</small></p>
+        
+        <div class="monitor-container">
+            <img id="slide-img" src="images/monitor1.png" alt="Monitorizare Resurse" class="poza-monitor">
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 - Proiect Informatica Aplicată</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
